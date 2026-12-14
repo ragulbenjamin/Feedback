@@ -1,0 +1,9 @@
+src/venv/
+src/.env
+src/db.sqlite3
+src/media/
+src/staticfiles/
+__pycache__/
+client/node_modules/
+client/dist/
+client/.env*

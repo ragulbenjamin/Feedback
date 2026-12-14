@@ -1,0 +1,4 @@
+# Keep Black and flake8 on the same line length (flake8 default: 79).
+[tool.black]
+line-length = 79
+extend-exclude = "venv"
